@@ -11,8 +11,8 @@ Detecting weeds in field images with deep-learning object detectors, comparing *
 - Annotated and preprocessed the images in **Roboflow**
 - Trained and tested **YOLOv11** and **RF-DETR** with **PyTorch** on **Google Colab**
 
-## Final project results
-| Metric | Value |
+## Final project results (RF-DETR)
+| Metric | RF-DETR |
 |---|---|
 | Precision | 94% |
 | Recall | 87.8% |
